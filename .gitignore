@@ -1,0 +1,10 @@
+*.jar
+*.class
+.DS_Store
+target/
+.idea/
+.vscode/
+cache/
+
+# Ignore private configuration file containing API keys
+src/main/resources/config.properties.never_commit
